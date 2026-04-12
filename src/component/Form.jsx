@@ -50,38 +50,38 @@ function Form() {
       {/* Form */}
 
    
-      <div className="form-card p-4  m-2 bg-transparent  ">
-        <h1 className=" heading p-4 mb-2">REGISTRATION <br /> FORM</h1>
+      <div className="form-card p-4  m-2 bg-transparent">
+        <h2 className="p-2 m-2 text-success shadow-sm">REGISTRATION  FORM</h2>
 
          
          {/* Full Name */}
          <form onSubmit={handleSubmit}>
-            <label className="label d-flex gap-3  align-items-center "> Name:
+            <label className="label d-flex gap-3  align-items-center text-success fs-5 "> Name:
                <input type="text" className="form-select mb-3 p-2 " name="fullName" placeholder="Enter Name" required onChange={handleChange} />
             </label>
             <br /> 
 
             {/* Email */}
             
-               <label className="label d-flex gap-3  align-items-center"> Email:
+               <label className="label d-flex gap-3  align-items-center text-success fs-5"> Email:
                   <input type="email" className="form-select mb-3 p-2" name="email" placeholder="Email" required onChange={handleChange} />
             </label>
             <br /> 
 
             {/* Phone */}
-            <label className="label d-flex gap-3  align-items-center"> Phone:
+            <label className="label d-flex gap-3  align-items-center text-success fs-5"> Phone:
                <input type="number" className="form-select mb-3 p-2" name="phone" placeholder="Phone Number" required onChange={handleChange} />
             </label>
             <br />
 
             {/* CNIC */}
-            <label className="label d-flex gap-3  align-items-center"> CNIC:
+            <label className="label d-flex gap-3  align-items-center text-success fs-5"> CNIC:
                <input type="text" className="form-select mb-3 p-2  " name="nice" placeholder="CNIC" required onChange={handleChange} />
             </label>
             <br />
 
             {/* Course */}
-            <label className="label d-flex gap-3  align-items-center"> Course:
+            <label className="label d-flex gap-3  align-items-center text-success fs-5"> Course:
                <select className="form-select mb-3" name="course" onChange={handleChange} required>
                   <option value="">Select Course</option>
                   <option value="Web Development">Web Development</option>
@@ -93,12 +93,12 @@ function Form() {
 
             {/* Gender */}
             <div  className="text-white mb-2  "></div>
-            <label className="label  gap-3  align-items-center">Gender:
+            <label className="label  gap-3  align-items-center text-success fs-5">Gender:
          
                <input type="radio" className="ms-2 text-light fs-5" name="gender" value="Male" onChange={handleChange} />Male
             </label>
 
-            <label className="label  gap-2  align-items-center mx-4" >
+            <label className="label  gap-2  align-items-center  text-success fs-5" >
                <input type="radio" className="ms-2 text-light" name="gender" value="Female" onChange={handleChange} />Female
 
             </label>
@@ -106,7 +106,7 @@ function Form() {
             
 
 
-          <button className="btn btn-primary w-100 border-0 ">
+          <button className="btn  w-100 text-light text-bg-primary border-0 my-btn ">
             Submit
           </button>
         </form>
